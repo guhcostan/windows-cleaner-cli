@@ -72,7 +72,7 @@ export async function cleanCommand(options: CleanCommandOptions): Promise<CleanS
     return null;
   }
 
-  let selectedItems: { categoryId: CategoryId; items: CleanableItem[] }[] = [];
+  let selectedItems: { categoryId: CategoryId; items: CleanableItem[] }[];
 
   if (options.all) {
     selectedItems = resultsWithItems.map((r) => ({
