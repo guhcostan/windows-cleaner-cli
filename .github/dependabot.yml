@@ -10,8 +10,11 @@ updates:
         patterns:
           - "@types/*"
           - "eslint*"
+          - "@eslint/*"
           - "typescript"
+          - "typescript-eslint"
           - "vitest"
+          - "@vitest/*"
           - "tsup"
           - "tsx"
 
